@@ -25,7 +25,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Work Command · Work Command Notes · Effective 1 October 2026</p>
+  <p class="meta">Work Command · Work Command Notes · Effective 28 December 2026</p>
 
   <p>Work Command is a personal notes and to-do app. It comes as a Mac app, and as the website
   Work Command Notes at <a href="https://jordanshipwreck.github.io/work-command-notes/">jordanshipwreck.github.io/work-command-notes</a>.
@@ -38,9 +38,13 @@
 
   <h2>What the app accesses in your Google account</h2>
   <ul>
-    <li><strong>Only the files you choose, or files the app creates for you, in Google Drive.</strong> Work Command
-    uses Google's <code>drive.file</code> permission. It cannot see the rest of your Drive. You pick your notes folder
-    with Google's own file picker.</li>
+    <li><strong>In the Mac app: Google Drive.</strong> The Mac app asks for permission to your whole Drive, because notes
+    that other apps put in your notes folder are hidden from it otherwise. It looks through your folder names to find your
+    notes folder, and opens and changes files only in the folder you choose.</li>
+    <li><strong>On the website: only the files you choose, or files the app creates for you.</strong> The website asks for
+    Google's narrower <code>drive.file</code> permission, and you pick your notes folder with Google's own file picker. If
+    you have also signed in to the Mac app, Google may give the website the Mac app's wider permission too. The website
+    still opens and changes files only in the folder you choose.</li>
     <li><strong>Your basic account identity</strong> (your email address and a Google account identifier), so the app
     can show which account is signed in and keep one person's choices separate from another's on the same device.</li>
   </ul>
